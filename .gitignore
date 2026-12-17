@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.git/
+yato.session
+bot.log
+config.py
+config_backup.py
