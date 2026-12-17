@@ -6,13 +6,13 @@ from pyrogram.types import CallbackQuery, Message, InlineKeyboardButton, InlineK
 async def texts(client, query):
     msg = f"""<blockquote>**Text Configuration:**</blockquote>
 **Start Message:**
-<pre>{client.messages.get('START', 'Empty')}</pre>
+{client.messages.get('START', 'Empty')}
 **Force Sub Message:**
-<pre>{client.messages.get('FSUB', 'Empty')}</pre>
+{client.messages.get('FSUB', 'Empty')}
 **About Message:**
-<pre>{client.messages.get('ABOUT', 'Empty')}</pre>
+{client.messages.get('ABOUT', 'Empty')}
 **Reply Message:**
-<pre>{client.reply_text}</pre>
+{client.reply_text}
     """
     reply_markup = InlineKeyboardMarkup([
         [InlineKeyboardButton(f'ꜱᴛᴀʀᴛ ᴛᴇxᴛ', 'start_txt'), InlineKeyboardButton(f'ꜰꜱᴜʙ ᴛᴇxᴛ', 'fsub_txt')],
